@@ -33,7 +33,7 @@ plt.rcParams.update({
 config = {
     # 1. 算例配置（支持动态适配，无需硬编码节点数）
     "GRAPH_TYPE": "hea_cmst",          
-    "HEA_PKL_PATH": "C:/GNN/code/s2v_cmst/CMST算例/hea_tc80_cmst.pkl",  # 可切换为hea_tc80_cmst.pkl
+    "HEA_PKL_PATH": "C:/GNN/code/s2v_cmst/CMST算例/hea_tc40_cmst.pkl",  # 可切换为hea_tc80_cmst.pkl
     "TARGET_CAPACITY_Q": 10,           
     "DEMAND_TYPE": "UD",               
     # 动态参数（加载算例后自动更新，无需手动修改）
@@ -49,7 +49,7 @@ config = {
     
     # 3. DQN训练参数（优化终止逻辑+适配多算例）
     "BATCH_SIZE": 32,                  
-    "EPISODES": 3000,                   # 可根据算例复杂度调整
+    "EPISODES": 1000,                   # 可根据算例复杂度调整
     "MAX_STEPS_PER_EPISODE": 100,       # 动态适配（非中心节点数×1.5，避免步数不足）
     "LEARNING_RATE": 5e-4,             
     "GAMMA": 1.0,                      
