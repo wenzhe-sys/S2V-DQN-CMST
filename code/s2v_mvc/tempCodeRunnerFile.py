@@ -1,0 +1,1 @@
+C:/GNN/data/mvc/gtype-barabasi_albert-nrange-8-15-n_graph-200-p-0.00-m-4.pkl

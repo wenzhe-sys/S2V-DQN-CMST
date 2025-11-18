@@ -1,0 +1,122 @@
+[
+  {
+    "graph_idx": 0,
+    "num_nodes": 25,
+    "model_cost": 143.89,
+    "greedy_cost": 232.23,
+    "opt_cost": 232.23,
+    "approx_ratio": 0.619601257374155,
+    "rel_greedy_advantage": 0.3803987426258451,
+    "uncovered_nodes": 0,
+    "feasible": true,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 1,
+    "num_nodes": 25,
+    "model_cost": Infinity,
+    "greedy_cost": 232.23,
+    "opt_cost": null,
+    "approx_ratio": Infinity,
+    "rel_greedy_advantage": 0,
+    "uncovered_nodes": 3,
+    "feasible": false,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 2,
+    "num_nodes": 28,
+    "model_cost": Infinity,
+    "greedy_cost": 232.23,
+    "opt_cost": null,
+    "approx_ratio": Infinity,
+    "rel_greedy_advantage": 0,
+    "uncovered_nodes": 3,
+    "feasible": false,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 3,
+    "num_nodes": 22,
+    "model_cost": Infinity,
+    "greedy_cost": 232.23,
+    "opt_cost": null,
+    "approx_ratio": Infinity,
+    "rel_greedy_advantage": 0,
+    "uncovered_nodes": 1,
+    "feasible": false,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 4,
+    "num_nodes": 27,
+    "model_cost": 133.25000000000003,
+    "greedy_cost": 232.23,
+    "opt_cost": 232.23,
+    "approx_ratio": 0.5737846100848298,
+    "rel_greedy_advantage": 0.42621538991517016,
+    "uncovered_nodes": 0,
+    "feasible": true,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 5,
+    "num_nodes": 25,
+    "model_cost": 90.59,
+    "greedy_cost": 232.23,
+    "opt_cost": 232.23,
+    "approx_ratio": 0.39008741334022307,
+    "rel_greedy_advantage": 0.6099125866597769,
+    "uncovered_nodes": 0,
+    "feasible": true,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 6,
+    "num_nodes": 30,
+    "model_cost": 136.79000000000002,
+    "greedy_cost": 232.23,
+    "opt_cost": 232.23,
+    "approx_ratio": 0.5890281186754511,
+    "rel_greedy_advantage": 0.4109718813245488,
+    "uncovered_nodes": 0,
+    "feasible": true,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 7,
+    "num_nodes": 24,
+    "model_cost": Infinity,
+    "greedy_cost": 232.23,
+    "opt_cost": null,
+    "approx_ratio": Infinity,
+    "rel_greedy_advantage": 0,
+    "uncovered_nodes": 1,
+    "feasible": false,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 8,
+    "num_nodes": 22,
+    "model_cost": 112.28,
+    "greedy_cost": 232.23,
+    "opt_cost": 232.23,
+    "approx_ratio": 0.4834861990268269,
+    "rel_greedy_advantage": 0.5165138009731731,
+    "uncovered_nodes": 0,
+    "feasible": true,
+    "constraints_satisfied": true
+  },
+  {
+    "graph_idx": 9,
+    "num_nodes": 25,
+    "model_cost": Infinity,
+    "greedy_cost": 232.23,
+    "opt_cost": null,
+    "approx_ratio": Infinity,
+    "rel_greedy_advantage": 0,
+    "uncovered_nodes": 1,
+    "feasible": false,
+    "constraints_satisfied": true
+  }
+]

@@ -1,0 +1,4 @@
+2025-11-16 23:46:19,541 - INFO - ============================================================
+2025-11-16 23:46:19,545 - INFO - 训练配置：{'TARGET_CAPACITY_Q': 10, 'EPISODES': 5000, 'LEARNING_RATE': 0.0001, 'GAMMA': 0.99, 'BATCH_SIZE': 64, 'MEMORY_CAPACITY': 10000, 'EPS_START': 0.9, 'EPS_END': 0.15, 'EPS_DECAY': 5000, 'TARGET_UPDATE': 100, 'MAX_STEPS_PER_EPISODE': 200, 'PKL_PATH': 'C:/GNN/code/s2v_cmst/CMST算例/hea_tc40_cmst.pkl', 'MODEL_SAVE_PATH': 'models/cmst_phase1_best.pth', 'LOG_INTERVAL': 100}
+2025-11-16 23:46:19,545 - INFO - 核心基准：贪心成本=768.0，最优解=614.4
+2025-11-16 23:46:19,545 - INFO - ============================================================
